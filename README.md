@@ -4,6 +4,7 @@ List of tools for dealing with the wonderful PDF format.
 
 ## API
 - [DocRaptor](https://docraptor.com) - Based on Prince, with libraries in PHP, Python, Node.js, Ruby, Java, and .NET
+- [Dynamic Document API](https://dynamicdocumentapi.com/html-to-pdf-api/) - REST API that turns HTML, URLs, Markdown or templates plus JSON into PDFs and images with Chromium, hosted in the EU; free tier, ZUGFeRD/XRechnung e-invoices on paid plans.
 - [PDFBolt](https://pdfbolt.com/docs) - HTML to PDF conversion API with Chromium rendering, templates, and AI generation
 - [PDFGate](https://pdfgate.com) - Generate PDFs, add form and signature fields, and send documents for e-signature.
 
