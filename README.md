@@ -1,4 +1,4 @@
-# awesome-pdf# awesome-pdf
+# awesome-pdf
 
 List of tools for dealing with the wonderful PDF format.
 
@@ -152,6 +152,7 @@ List of tools for dealing with the wonderful PDF format.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
 - [abcdtools](https://abcdtools.in) – Free PDF & image tools (merge, split, compress, rotate, watermark, organize, crop, and more) that run 100% client-side in the browser — no uploads, no account, no limits.
+- [PDF Adda](https://pdf.flukytech.com/) – Free browser-based PDF tools (compress to an exact size such as 100 KB, merge, split, JPG to PDF, PDF to JPG) that run on your device, with no upload and no sign-up. Available in English and 11 Indian languages.
 
 ## HASKELL
 
