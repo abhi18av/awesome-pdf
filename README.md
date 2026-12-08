@@ -261,6 +261,8 @@ List of tools for dealing with the wonderful PDF format.
 
 * [textract](https://github.com/dbashford/textract)
 
+* [thermal-tattoo-stencil-pdf-calibrator](https://github.com/soler-yang/thermal-tattoo-stencil-pdf-calibrator) - Zero-dependency Node.js/ESM library and CLI for 72.0 pt/in 1:1 thermal stencil PDF calibration sheets and multi-page tiling.
+
 ## LATEX
 
 - [cv-boilerplate](https://github.com/mrzool/cv-boilerplate)
