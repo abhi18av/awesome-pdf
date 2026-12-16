@@ -148,6 +148,7 @@ List of tools for dealing with the wonderful PDF format.
 ## Online PDF Tools
 - [AllInOneTools](https://allinonetools.net/pdf-tools) – Privacy-first online PDF tools to convert, compress, merge, and edit PDFs directly in the browser (no uploads, no sign-up).
 - [Fluranto](https://www.fluranto.com/en/pdf) - Browser-based PDF tools to merge, split, reorder, rotate, extract pages, add page numbers, watermark, and convert between images and PDF. No signup required.
+- [LabelPDF](https://labelpdf.app/) – Browser-local vector PDF label sheet generator for Avery templates (5160, 5163, 5167, 8160, 5260), Excel/CSV batch merges, FNSKU barcodes, and GHS hazard labels with 0.1 mm printer calibration (no uploads, no signup, no watermarks).
 - [MiOffice](https://mioffice.ai) – AI office suite with 66+ browser-based applications for PDF conversion, compression, merging, splitting, and document scanning. All processing runs client-side via WebAssembly — documents never leave the device.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
