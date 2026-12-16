@@ -152,6 +152,7 @@ List of tools for dealing with the wonderful PDF format.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
 - [abcdtools](https://abcdtools.in) – Free PDF & image tools (merge, split, compress, rotate, watermark, organize, crop, and more) that run 100% client-side in the browser — no uploads, no account, no limits.
+- [CECO PDF](https://cecopdf.com) – Corrects a wrong word in a PDF or a scan in the document's own font, then checks that nothing else on the page changed. Also merge, split, compress, convert, OCR, protect and compare PDFs, free to download. Files are processed on CECO's server, not in the browser.
 
 ## HASKELL
 
