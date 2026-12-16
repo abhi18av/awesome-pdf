@@ -261,6 +261,8 @@ List of tools for dealing with the wonderful PDF format.
 
 * [textract](https://github.com/dbashford/textract)
 
+* [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer)
+
 ## LATEX
 
 - [cv-boilerplate](https://github.com/mrzool/cv-boilerplate)
