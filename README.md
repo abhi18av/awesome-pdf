@@ -140,6 +140,7 @@ List of tools for dealing with the wonderful PDF format.
 - [pdftabextract](https://github.com/WZBSocialScienceCenter/pdftabextract)
 
 - [doc2text](https://github.com/jlsutherland/doc2text)
+- [acroformer](https://github.com/furyoktria/acroformer)
 
 ## OCAML
 
