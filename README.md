@@ -141,6 +141,8 @@ List of tools for dealing with the wonderful PDF format.
 
 - [doc2text](https://github.com/jlsutherland/doc2text)
 
+- [InkProof](https://github.com/nazeeh111/inkproof) - Local-first Python verification tool that checks OCR-extracted PDF numerals against page pixels with counterfactual evidence.
+
 ## OCAML
 
 - [caradoc](https://github.com/ANSSI-FR/caradoc)
