@@ -152,6 +152,7 @@ List of tools for dealing with the wonderful PDF format.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
 - [abcdtools](https://abcdtools.in) – Free PDF & image tools (merge, split, compress, rotate, watermark, organize, crop, and more) that run 100% client-side in the browser — no uploads, no account, no limits.
+- [Toolsy Hub](https://www.toolsy-hub.com/tools/pdf) - Free PDF tools that run in the browser: compress to a set size (100 KB, 200 KB, 1 MB), merge, split, unlock, JPG to PDF and PDF to JPG. Files you add stay on your device, no sign-up.
 
 ## HASKELL
 
