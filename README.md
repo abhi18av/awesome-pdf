@@ -261,6 +261,8 @@ List of tools for dealing with the wonderful PDF format.
 
 * [textract](https://github.com/dbashford/textract)
 
+* [avery-5160-qr-bin-labels](https://github.com/LiuZhiXiong/avery-5160-qr-bin-labels) - Millimeter-calibrated Node.js CLI & ESM library for generating Avery 5160 (30-up) and 4x6 thermal QR label PDFs from CSV.
+
 ## LATEX
 
 - [cv-boilerplate](https://github.com/mrzool/cv-boilerplate)
