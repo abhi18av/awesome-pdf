@@ -261,6 +261,8 @@ List of tools for dealing with the wonderful PDF format.
 
 * [textract](https://github.com/dbashford/textract)
 
+* [pdf-tts-text](https://github.com/timbrereads/pdf-tts-text) - Cleans pdf.js text for reading aloud: drops running headers, page numbers and footnotes, rejoins hyphenated words and handles two-column pages (MIT, no dependencies).
+
 ## LATEX
 
 - [cv-boilerplate](https://github.com/mrzool/cv-boilerplate)
