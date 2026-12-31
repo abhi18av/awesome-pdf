@@ -272,3 +272,7 @@ List of tools for dealing with the wonderful PDF format.
 ## SWIFT
 
 - [PDFGenerator](https://github.com/sgr-ksmt/PDFGenerator)
+
+## Desktop PDF Tools
+
+- [Maatram](https://maatram.demonstrate.website/) - Your all-in-one media app that's just 8.5 MB and built in Rust — proprietary offline Windows freeware for PDF editing, redaction, signing, OCR, compression, and conversion.
