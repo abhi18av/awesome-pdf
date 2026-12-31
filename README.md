@@ -261,6 +261,8 @@ List of tools for dealing with the wonderful PDF format.
 
 * [textract](https://github.com/dbashford/textract)
 
+* [pdf-print-calibration-ruler](https://github.com/poirot1226/pdf-print-calibration-ruler) - MIT-licensed pdf-lib helper for 1:1 PostScript print calibration rulers (1.00" / 25mm), coin checks, and scale compensation.
+
 ## LATEX
 
 - [cv-boilerplate](https://github.com/mrzool/cv-boilerplate)
