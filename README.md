@@ -152,6 +152,7 @@ List of tools for dealing with the wonderful PDF format.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
 - [abcdtools](https://abcdtools.in) – Free PDF & image tools (merge, split, compress, rotate, watermark, organize, crop, and more) that run 100% client-side in the browser — no uploads, no account, no limits.
+- [DocSanitize by SoloFlowOS](https://docsanitize.soloflowos.com/) – Open-source (MIT) browser-local PDF & DOCX sanitizer that strips Info dictionaries, XMP metadata, PieceInfo, markup annotations, and incremental-save history via Web Worker reachability GC and read-back verification. No uploads, works offline.
 
 ## HASKELL
 
