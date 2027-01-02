@@ -152,6 +152,7 @@ List of tools for dealing with the wonderful PDF format.
 
 - [PDFGem](https://pdfgem.io) – Free privacy-first suite of 28 browser-based PDF tools (merge, split, compress, convert, edit, fill forms, redact, read). All processing runs client-side — no uploads, no account required. Supports 16 languages.
 - [abcdtools](https://abcdtools.in) – Free PDF & image tools (merge, split, compress, rotate, watermark, organize, crop, and more) that run 100% client-side in the browser — no uploads, no account, no limits.
+- [WCAGDoc](https://wcagdoc.com) – Cross-platform online PDF accessibility checker and remediation workbench (embedded veraPDF 1.30.4 ISO 14289-1 PDF/UA-1, 240-DPI WCAG 2.2 AA color contrast audit, and MCID screen-reader checks). Free 1-click X-Ray with volatile-RAM zero retention, no sign-up required.
 
 ## HASKELL
 
